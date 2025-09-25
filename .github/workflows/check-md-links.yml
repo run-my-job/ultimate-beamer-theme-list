@@ -1,17 +1,12 @@
----
 
 name: Check Markdown links
 
 permissions: read-all
 
-on:
-  push:
-  schedule:
-    - cron: "0 9 * * *" # every day at 9am
-
+on: push
 jobs:
   markdown-link-check:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
